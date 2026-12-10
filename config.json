@@ -1,0 +1,4 @@
+{
+  "pipelineRepository": "subelips/video-localization",
+  "workflowFile": "pipeline_orchestrator.yml"
+}

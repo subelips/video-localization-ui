@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#102f2a">
+  <title>Phòng lồng tiếng · Tra cứu tác vụ</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="top"><div class="wrap bar"><strong><i class="mark" aria-hidden="true"></i> Phòng lồng tiếng</strong><a id="repo-link" href="https://github.com/subelips/video-localization">Kho dự án ↗</a></div></header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <h1 id="title">Theo dõi tác vụ<br><em>lồng tiếng Việt.</em></h1>
+      <div class="tracks" aria-hidden="true"><div class="wave"></div><div class="baseline"></div></div>
+    </section>
+    <div class="workspace">
+      <section class="console">
+        <h2>Tra cứu tiến độ</h2>
+        <form id="status-form">
+          <label for="job-id">Mã tác vụ</label>
+          <div class="input-row"><input id="job-id" name="job_id" type="text" autocapitalize="none" spellcheck="false" maxlength="63" placeholder="phim-demo" required><button id="search" type="submit" disabled>Tra cứu</button></div>
+        </form>
+        <p id="message" role="status">Nhập mã của tác vụ đã bật chia sẻ tiến độ.</p>
+        <div id="result" hidden>
+          <div class="result-title"><h3 id="result-id"></h3><span id="status"></span></div>
+          <dl><div><dt>Công việc</dt><dd id="task"></dd></div><div><dt>Cập nhật</dt><dd><time id="updated"></time></dd></div></dl>
+          <a id="download" hidden>Tải video MP4 ↗</a>
+        </div>
+      </section>
+      <aside><h2>Điều phối video</h2><p>Tải <code>source.mp4</code> lên một release, sau đó chọn <b>Run workflow</b> và nhập tag của release. Bật chia sẻ tiến độ để tra cứu ở đây.</p>
+        <a id="release-link" href="https://github.com/subelips/video-localization/releases/new">Tạo release ↗</a>
+        <a id="workflow-link" href="https://github.com/subelips/video-localization/actions/workflows/pipeline_orchestrator.yml">Mở GitHub Actions ↗</a>
+        <small>Điều phối và tải thành phẩm cần tài khoản có quyền vào kho dự án.</small>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
